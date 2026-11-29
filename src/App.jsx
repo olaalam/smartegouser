@@ -23,6 +23,7 @@ import TelegramConnectPage from "./pages/TelegramConnectPage";
 import TikTokConnectPage from "./pages/TikTokConnectPage";
 import TikTokChatPage from "./pages/TikTokChatPage";
 import EcommerceOrdersPage from "./pages/EcommerceOrdersPage";
+import ClientsPage from "./pages/ClientsPage";
 
 // ─── Route guards ─────────────────────────────────────────────────────────────
 
@@ -88,6 +89,11 @@ export default function App() {
         <Route
           path="/tiktok-chat"
           element={<PrivateRoute><AppLayout><TikTokChatPage /></AppLayout></PrivateRoute>}
+        />
+
+        <Route
+          path="/clients"
+          element={<PrivateRoute><AppLayout><ClientsPage /></AppLayout></PrivateRoute>}
         />
 
         <Route

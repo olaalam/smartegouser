@@ -45,6 +45,7 @@ export const API_ENDPOINTS = {
     EMBEDDED_SIGNUP: "whats/embedded-signup",
     REGISTER: (id) => `whats/items/${encodeURIComponent(id)}/register`,
     RESUBSCRIBE_WEBHOOK: (id) => `whats/items/${encodeURIComponent(id)}/resubscribe-webhook`,
+    TEMPLATE_STATUS_ITEMS: "user/whats/template-status-items",
   },
   TELEGRAM: {
     CONNECT: "user/telegram/connect",
@@ -69,5 +70,13 @@ export const API_ENDPOINTS = {
     CHAT_CONVERSATIONS: "user/chat/tiktok/conversations",
     CHAT_MESSAGES: "user/chat/tiktok/messages",
     CHAT_SEND: "user/chat/tiktok/send",
+  },
+  CLIENTS: {
+    LIST: "user/clients",
+    CREATE: "user/clients",
+    DETAIL: (id) => `user/clients/${encodeURIComponent(id)}`,
+    UPDATE: (id) => `user/clients/${encodeURIComponent(id)}`,
+    DELETE: (id) => `user/clients/${encodeURIComponent(id)}`,
+    SEND_MESSAGES: "user/clients/send-messages",
   },
 };
